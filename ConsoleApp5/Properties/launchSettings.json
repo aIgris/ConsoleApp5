@@ -1,0 +1,9 @@
+
+{
+  "profiles": {
+    "ConsoleApp5": {
+      "commandName": "Project",
+      "commandLineArgs": "library.json"
+    }
+  }
+}
